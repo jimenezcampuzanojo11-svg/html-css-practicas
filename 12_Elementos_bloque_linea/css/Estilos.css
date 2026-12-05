@@ -1,0 +1,84 @@
+/*9 css*/
+
+.alinea{
+  display: flex;
+}
+
+.red{
+  color: white;
+  background: red;
+  width: 33%;
+  margin: 20px 10px 20px 10px;
+  padding: 10px;
+}
+
+.green{
+  color: white;
+  background: green;
+  width: 33%;
+  margin: 20px 10px 20px 10px;
+  padding: 10px;
+}
+
+.blue{
+  color: white;
+  background: blue;
+  width: 33%;
+  margin: 20px 10px 20px 10px;
+  padding: 10px;
+}
+
+.botones{
+  background: #c3fffd;
+}
+
+.botones:hover{
+  background: #2f2eff;
+}
+
+.botones:active{
+  background: #f9f9ff;
+}
+
+.espacios{
+
+  background: yellow;
+  width: 70%;
+
+  margin-top: 20px;
+  margin-left: 20px;
+  margin-bottom: 20px;
+  margin-right: 50px;
+
+  padding-top: 10px;
+  padding-left: 10px;
+  padding-bottom: 10px;
+  padding-right: 1px;
+
+}
+
+#Titulo{
+  background:red;
+  color: white;
+  margin: 10px 500px 20px 15px;
+  padding: 40px 20px 20px 20px;
+}
+
+#centro{
+  text-align: center;
+  display: block;
+}
+
+#linea{
+  display: inline-block;
+}
+
+#opacidad1{
+  background: rgba(0,0,255,0.5);
+  margin-left: 20px;
+}
+
+#opacidad2{
+  background: rgba(0,255,0,0.5);
+  margin-left: 120px;
+}

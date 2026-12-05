@@ -1,0 +1,12 @@
+.idea/
+*.iml
+out/
+node_modules/
+LICENSE.txt
+package.json
+robots.txt
+site.webmanifest
+webpack*.js
+.gitkeep
+.DS_Store
+Thumbs.db

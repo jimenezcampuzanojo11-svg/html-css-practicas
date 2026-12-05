@@ -1,0 +1,21 @@
+#n1{
+  background-color: aqua;
+}
+
+#n2{
+  Color: pink;
+}
+
+#n3{
+  Color: red;
+  background-color: blue;
+}
+
+.individual{
+  Color: springgreen !important;
+}
+
+.grupal{
+  background-color: navy;
+  Color: orange;
+}

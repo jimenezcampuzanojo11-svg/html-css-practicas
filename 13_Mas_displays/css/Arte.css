@@ -1,0 +1,140 @@
+/*10 css*/
+
+#textos {
+  background: rgba(255, 0, 0, 0.5);
+  margin-left: 20px;
+}
+
+#linea{
+  display: flex;
+}
+
+#titulo{
+  text-align: center;
+  width: 50%;
+  color: white;
+  background: yellow;
+  margin-left: 330px;
+}
+
+#contorno{
+  background: purple;
+}
+
+#enlinea{
+  display: flex;
+}
+
+#unico{
+  margin: 26px 30px 10px 20px;
+}
+
+#boton1{
+  color: white;
+  background: yellow;
+}
+
+#boton1:hover{
+  background: #f9ff72;
+}
+
+#boton1:active{
+  color: yellow;
+  background: white;
+}
+
+#boton2{
+  color: white;
+  background: red;
+}
+
+#boton2:hover{
+  background: tomato;
+}
+
+#boton2:active{
+  color: red;
+  background: white;
+}
+
+#boton3{
+  color: white;
+  background: blue;
+}
+
+#boton3:hover{
+  background: deepskyblue;
+}
+
+#boton3:active{
+  color: blue;
+  background: white;
+}
+
+#boton4{
+  color: white;
+  background: purple;
+}
+
+#boton4:hover{
+  background: plum;
+}
+
+#boton4:active{
+  color: purple;
+  background: white;
+}
+
+#boton5{
+  color: white;
+  background: green;
+}
+
+#boton5:hover{
+  background: lawngreen;
+}
+
+#boton5:active{
+  color: green;
+  background: white;
+}
+
+#diseño{
+  background: orange;
+  display: flex;
+  justify-content: space-around;
+}
+
+#detalles1{
+  display: flex;
+  justify-content: flex-end;
+}
+
+#detalles3{
+  display: flex;
+  justify-content: center;
+}
+
+.detalles2{
+  text-decoration: none;
+}
+
+.formato{
+  width: 70%;
+  background: blue;
+  margin: 25px 10px 25px 65px;
+  padding: 5px 10px 5px 10px;
+  display: block;
+}
+
+.bloques{
+  width: 30%;
+  background: springgreen;
+  display: inline-block;
+  margin: 9px;
+  padding: 5px 10px;
+}
+
+.espacios{
+  margin: 10px 30px 10px 20px;
+}

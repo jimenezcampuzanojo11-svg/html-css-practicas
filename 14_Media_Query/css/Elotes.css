@@ -1,0 +1,111 @@
+/*11 css*/
+
+#fondo{
+  background: lightskyblue;
+}
+
+#titulo{
+  background: yellow;
+  display: flex;
+  justify-content: space-around;
+}
+
+#imagen{
+  margin: 55px 10px;
+}
+
+#esquina{
+  margin-left: 1044px;
+}
+
+#elote{
+  background: rgb(255,0,0);
+  padding: 5px;
+}
+
+#elote:hover{
+  background: springgreen;
+}
+
+#centradito{
+  text-align: center;
+  margin-top: 10px;
+  color: blue;
+}
+
+.boton{
+  text-decoration: none;
+}
+
+.diseño{
+  background: yellow;
+}
+
+.diseño:hover{
+  background: deepskyblue;
+}
+
+.diseño:active{
+  background: mediumpurple;
+}
+
+.palabras{
+  background: red;
+  color: white;
+  display: block;
+  padding: 5px 10px;
+}
+
+.palabras:hover{
+  background: orange;
+}
+
+.flex{
+  display: flex;
+}
+
+.fles{
+  display: flex;
+  margin-left: 110px;
+}
+
+.bloque{
+  display: block;
+}
+
+.espaciox{
+  display: flex;
+  justify-content: space-around;
+  background: green;
+  margin-top: 10px
+}
+
+.espacios{
+  display: flex;
+  justify-content: space-around;
+  background: green;
+}
+
+.estilos{
+  background: blue;
+  color: white;
+  width: 30%;
+  margin: 5px;
+  padding: 5px;
+}
+
+.alinea{
+  margin: 17px 1px 1px 12px;
+}
+
+@media (max-width: 500px){
+
+  #fondo{
+    background: mediumpurple;
+  }
+
+  #titulo{
+    flex-direction: column;
+  }
+
+}

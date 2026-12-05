@@ -1,0 +1,213 @@
+/*13 css*/
+
+#FondoInterfaz{
+  background: mediumpurple;
+}
+
+#DiseñoFondo{
+  background: purple;
+  justify-content: space-around;
+  padding: 5px;
+}
+
+#n1{
+  padding: 5px 10px;
+}
+
+#n2{
+  padding: 8px 10px 5px 10px;
+}
+
+#n3{
+  padding: 13px 10px 5px 10px;
+}
+
+#n4{
+  padding: 16px 10px 5px 10px;
+}
+
+#n5{
+  padding: 18px 10px 5px 10px;
+}
+
+#n6{
+  padding: 20px 10px 5px 10px;
+}
+
+#Derecho{
+  justify-items: end;
+}
+
+#detallitos{
+  background: darkorange;
+  margin-top: 15px;
+}
+
+#imagen2{
+  display: none;
+}
+
+#DiseñoListas{
+  justify-content: space-around;
+}
+
+#DiseñoListas2{
+  display: none;
+}
+
+#DivideyVencer{
+  justify-content: space-around;
+  color: white;
+  background: rgba(255,255,255,0.5);
+  margin-top: 10px;
+}
+
+#DiseñoBotones{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 10px;
+  background: white;
+}
+
+.Listas{
+  margin-top: 30px;
+  color: white;
+}
+
+.flex{
+  display: flex;
+}
+
+.bloque{
+  background: blue;
+  color: white;
+  margin-top: 5px;
+  margin-bottom: 5px;
+}
+
+.bloque:hover{
+  background: dodgerblue;
+}
+
+.lorem{
+  color: red;
+  background: gold;
+  width: 75%;
+  margin: 5px;
+  padding: 5px;
+}
+
+.lorem:hover{
+  color: gold;
+  background: red;
+}
+
+.coca-cola{
+  margin: -20px;
+}
+
+.azul{
+  background: blue;
+  display: block;
+}
+
+.azul:hover{
+  background: dodgerblue;
+}
+
+.azul:active{
+  background: cyan;
+}
+
+.rojo{
+  background: red;
+  display: block;
+}
+
+.rojo:hover{
+  background: tomato;
+}
+
+.rojo:active{
+  background: #ffa2a3
+}
+
+.verde{
+  background: green;
+  display: block;
+}
+
+.verde:hover{
+  background: lawngreen;
+}
+
+.verde:active{
+  background: springgreen;
+}
+
+.amarillo{
+  background: yellow;
+  display: block;
+}
+
+.amarillo:hover{
+  background: #f9ff72
+}
+
+.amarillo:active{
+  background: #fcffd2;
+}
+
+.negro{
+  border: black;
+}
+
+.ultimo{
+  text-align: center;
+  color: white;
+}
+
+@media(max-width: 800px){
+
+  #DiseñoFondo{
+    justify-content: center;
+  }
+
+  #imagen{
+    display: none;
+  }
+
+  #imagen2{
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+  }
+
+  #DiseñoListas{
+    display: none;
+  }
+
+  #DiseñoListas2{
+    display: flex;
+    justify-content: space-around;
+  }
+
+  #DivideyVencer{
+    color: red;
+    background: rgba(255,0,0,0.5);
+  }
+
+  #DiseñoBotones{
+    background: rgba(255,255,255,0.5);
+  }
+
+  .Listas{
+    margin-top: 25px;
+    color: red;
+  }
+
+  .coca-cola{
+    margin: 1px;
+  }
+
+}

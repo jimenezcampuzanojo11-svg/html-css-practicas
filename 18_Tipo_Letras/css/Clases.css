@@ -1,0 +1,153 @@
+/*15 css*/
+
+.justifica{
+  display: flex;
+  justify-content: space-around;
+}
+
+.flex{
+  display: flex;
+}
+
+.none{
+  display: none;
+}
+
+.imagen{
+  background: springgreen;
+  margin: 10px 1px 7px 1px;
+  padding: 1px 5px 1px 10px;
+  border: 2px solid green;
+  border-radius: 5px;
+}
+
+.imagen:hover{
+  background: green;
+}
+
+.PartesTitulo{
+  background: springgreen;
+  padding: 5px 10px;
+  border: 2px solid green;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+.PartesTitulo:hover{
+  background: green;
+}
+
+.Anchura{
+  width: 200px;
+}
+
+.Contenido{
+  width: 250px;
+  background: gainsboro;
+  border: 2px solid black;
+  box-shadow: 20px 1px 1px 1px rgba(0,0,0,0.5);
+}
+
+.Contenido:hover{
+  background: grey;
+  color: white;
+  border: 2px solid white;
+}
+
+.centrado1{
+  margin-left: 60px;
+}
+
+.centrado2{
+  margin-left: 30px;
+  margin-bottom: 10px;
+}
+
+.centrado3{
+  margin: 1px 29px;
+}
+
+.centrado4{
+  margin: auto 36px;
+  text-decoration: none;
+  color: blue;
+}
+
+.rojo{
+  background: red;
+  color: red !important;
+}
+
+.azul{
+  background: blue;
+  color: blue !important;
+}
+
+.amarillo{
+  background: yellow;
+  color: yellow !important;
+}
+
+.verde{
+  background: mediumspringgreen;
+  color: mediumspringgreen !important;
+}
+
+.rosa{
+  background: pink;
+  color: pink !important;
+}
+
+.naranja{
+  background: orange;
+  color: orange !important;
+}
+
+.morado{
+  background: purple;
+  color: purple !important;
+}
+
+.azulclaro{
+  background: deepskyblue;
+  color: deepskyblue !important;
+}
+
+.dorado{
+  background: gold;
+  color: gold  !important;
+}
+
+.blanco{
+  color: white !important;
+  border-block-color: white;
+  margin: 10px;
+}
+
+.blanco:hover{
+  color: black;
+  border-block-color: black;
+}
+
+.blanco:active{
+  color: seagreen;
+  border-block-color: seagreen;
+}
+
+.DS{
+  margin: 9px 20px;
+  color: white;
+  font-size: 21px;
+}
+
+.EstiloDiv{
+  background: purple;
+  color: white;
+  padding: 5px;
+  border: 2px solid white;
+  border-radius: 20px;
+}
+
+.EstiloDiv:hover{
+  background: rgba(255,0,255,0.5)
+}

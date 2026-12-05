@@ -1,0 +1,53 @@
+/*6 css*/
+
+ol{
+  Color: blue;
+  background-color: rgba(255,0,0,0.5);
+}
+
+ul{
+  Color: red;
+  background-color: rgba(0,0,255,0.5);
+}
+
+.azul{
+  background-color: blue;
+}
+
+.rojo{
+  background-color: red;
+}
+
+.p1{
+
+  padding-top: 10px;
+  padding-right: 20px;
+  padding-bottom: 10px;
+  padding-left: 20px;
+
+}
+
+.p2{padding: 10px 20px 10px 20px;}
+
+.p3{padding: 10px 20px;}
+
+.p4{padding: 15px;}
+
+#n1{
+  background-color: blue;
+}
+
+#m1{
+
+  margin-top: 50px;
+  margin-right: 20px;
+  margin-bottom: 50px;
+  margin-left: 20px;
+
+}
+
+#m2{margin: 50px 20px 50px 20px;}
+
+#m3{margin: 50px 20px;}
+
+#m4{margin: 30px;}

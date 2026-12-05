@@ -1,0 +1,55 @@
+/*16 css*/
+
+#ColorInterfaz{
+  background: seagreen;
+}
+
+#FormatoTitulo{
+  color: white;
+  background: burlywood;
+  border: 2px solid brown;
+  height: 100px;
+}
+
+#FormatoTitulo:hover{
+  background: brown;
+}
+
+#LineaColorida{
+  background: mediumpurple;
+  padding: 5px;
+  font-family: "Oswald", sans-serif;
+  border: 2px solid rebeccapurple;
+}
+
+#LineaColorida2{
+  background: mediumpurple;
+  padding: 5px;
+  font-family: "Oswald", sans-serif;
+  border: 2px solid rebeccapurple;
+}
+
+#LineaColorida:hover{
+  background: indigo;
+}
+
+#LineaColorida2:hover{
+  background: indigo;
+}
+
+#ContenidoFooter{
+  color: white;
+  text-align: center;
+  background: rgba(0,0,0,0.5);
+}
+
+#ContenidoFooter:hover{
+  color: rgba(255,255,255,0.5);
+  background: black;
+  display: block;
+}
+
+#DistanciaSegura{
+  margin: 17px;
+}
+

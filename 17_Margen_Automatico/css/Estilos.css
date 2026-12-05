@@ -1,0 +1,261 @@
+/*14 css*/
+
+#ColorInterfaz{
+  background: lightseagreen;
+}
+
+#Titulo{
+  background: yellow;
+}
+
+#TituloDiferente{
+  display: none;
+}
+
+#detallitos1{
+  margin-left: -60px;
+}
+
+#detallitos2{
+  margin-right: -30px;
+}
+
+#arreglo{
+  background: rgba(255,0,0,0.6);
+}
+
+#arreglo:hover{
+  background: rgba(192,192,192,0.8);
+}
+
+#EstadoImagen{
+  margin: 60px 17px 60px -17px;
+}
+
+#EstadoImagen2{
+  display: none;
+}
+
+#EspacioCorrecto{
+  margin-left: 28px;
+}
+
+#ImagenLista{
+  justify-content: space-around;
+}
+
+#ImagenLista2{
+  display: none;
+  justify-content: space-around;
+}
+
+#EstiloImagenLista2{
+  display: none;
+}
+
+#FondoBotones{
+  background: mediumpurple;
+  padding: 4px;
+}
+
+#FondoBotones:hover{
+  background: purple;
+}
+
+#DiseñoFinal{
+  Color: white;
+  margin: 5px auto;
+}
+
+.flex{
+  display: flex;
+}
+
+.PartesTitulo{
+  color: white;
+  background: black;
+  padding: 5px 10px;
+}
+
+.PartesTitulo:hover{
+  color: black;
+  background: white;
+}
+
+.justifica{
+  justify-content: space-around;
+}
+
+.bloques{
+  width: 80%;
+  background: red;
+  color: gold;
+  padding: 5px 10px;
+}
+
+.bloques:hover{
+  background: black;
+  color: #cccccc;
+}
+
+.Listas{
+  background: blue;
+  color: rgb(192,192,192);
+  padding: 5px 100px;
+}
+
+.Listas:hover{
+  color: white;
+}
+
+.none{
+  display:none !important;
+}
+
+.EspacioCorrecto{
+  display: flex;
+  justify-content: space-around;
+}
+
+.color1{
+  background: rgb(255,0,0);
+}
+
+.color1:hover{
+  background: rgba(255,0,0, 0.5);
+}
+
+.color1:active{
+  background: #ff0056
+}
+
+.color2{
+  background: rgb(0,255,0);
+}
+
+.color2:hover{
+  background: rgba(0,255,0,0.5);
+}
+
+.color2:active{
+  background: green;
+}
+
+.color3{
+  background: rgb(0,0,255);
+}
+
+.color3:hover{
+  background: rgba(0,0,255,0.5);
+}
+
+.color3:active{
+  background: darkblue;
+}
+
+.color4{
+  background: rgb(255,255,0);
+}
+
+.color4:hover{
+  background: rgba(255,255,0, 0.5);
+}
+
+.color4:active{
+  background: #ffc901;
+}
+
+.color5{
+  background: rgb(0,255,255);
+}
+
+.color5:hover{
+  background: rgba(0,255,255,0.5);
+}
+
+.color5:active{
+  background: deepskyblue;
+}
+
+.color6{
+  background: rgb(255,0,255);
+}
+
+.color6:hover{
+  background: rgba(255,0,255,0.5);
+}
+
+.color6:active{
+  background: deeppink;
+}
+
+.blanco{
+  border-block-color: white;
+}
+
+.colorletra1{
+  color: rgb(255,0,0);
+}
+
+.colorletra2{
+  color: rgb(0,255,0);
+}
+
+.colorletra3{
+  color: rgb(0,0,255);
+}
+
+.colorletra4{
+  color: rgb(255,255,0);
+}
+
+.colorletra5{
+  color: rgb(0,255,255);
+}
+
+.colorletra6{
+  color: rgb(255,0,255);
+}
+
+@media(max-width: 650px){
+
+  #Titulo{
+    display:none
+  }
+
+  #TituloDiferente{
+    display: flex;
+    justify-content: center;
+    background: yellow;
+  }
+
+  #EstadoImagen{
+    display: none;
+  }
+
+  #EstadoImagen2{
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+  }
+
+  #EstiloImagenLista{
+    display:none;
+  }
+
+  #EstiloImagenLista2{
+    display: flex;
+  }
+
+  #ImagenLista{
+    display: none;
+  }
+
+  #ImagenLista2{
+    display: flex;
+  }
+
+  .none{
+    display: block !important;
+  }
+}

@@ -1,0 +1,236 @@
+<!--17 html-->
+
+<!DOCTYPE html>
+<html lang = "es">
+
+<head>
+  <meta charset = "UTF-8">
+  <meta name = "viewport" content = "width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content = "ie=edge">
+  <title>Otro html</title>
+  <link href = "css/Estilos.css" rel = "stylesheet">
+  <script src="https://kit.fontawesome.com/8a14241e41.js" crossorigin="anonymous"></script>
+</head>
+
+<body id = "ColorInterfaz">
+
+  <hr>
+
+  <header id = "Titulo">
+    <div class = "flex justifica">
+      <h1 id = "detallitos1" class = "PartesTitulo">Puedes</h1>
+      <h1 class = "PartesTitulo">esto</h1>
+      <h1 class = "PartesTitulo">deberia</h1>
+      <h1 id = "detallitos2" class = "PartesTitulo">ser</h1>
+    </div>
+
+    <div class = "flex justifica">
+      <h1 class = "PartesTitulo">leer</h1>
+      <h1 class = "PartesTitulo" onclick = "funcion1()"><i>como</i></h1>
+      <h1 class = "PartesTitulo">de</h1>
+    </div>
+  </header>
+
+  <header id = "TituloDiferente">
+    <h1 class = "PartesTitulo">Te</h1>
+    <h1 class = "PartesTitulo">diste</h1>
+    <h1 class = "PartesTitulo">cuenta</h1>
+
+    <h1 class = "PartesTitulo" onclick = "funcion1()"><i>que</i></h1>
+    <h1 class = "PartesTitulo">ya</h1>
+    <h1 class = "PartesTitulo">soy</h1>
+    <h1 class = "PartesTitulo">diferente</h1>
+  </header>
+
+  <hr>
+
+  <script>
+    function funcion1(){
+      alert("Haz presionado este cuadro");
+    }
+  </script>
+
+  <section id = "arreglo" class = "flex">
+
+    <article id = "EspacioCorrecto">
+      <p class = "bloques">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquid consequuntur delectus distinctio eius, facilis
+        odit quo! Accusantium alias cum cumque eaque, impedit ipsum, iste mollitia, nostrum quas ratione reiciendis voluptatibus!</p>
+      <p class = "bloques">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Assumenda doloremque dolores eaque error magni neque
+        nostrum temporibus ut. Eos, natus omnis! Amet consectetur dolor dolorem enim illo rerum similique totam!</p>
+      <p class = "bloques">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Adipisci aspernatur blanditiis, cum dolor, dolorem ea,
+        enim eos error itaque laborum porro provident quae ratione. Esse, iste, necessitatibus. Inventore, ipsa, magni?</p>
+      <p class = "bloques">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Corporis cumque eius et explicabo fuga harum, natus,
+        obcaecati, rem soluta tempora tenetur voluptatibus voluptatum? Accusantium delectus ea fugit minima nam neque.</p>
+    </article>
+
+    <article id = "EstadoImagen" onclick = "funcion2()">
+      <img src = "img/Cafe.jpg" alt = "cafe">
+    </article>
+
+    <article class = "flex">
+
+      <div>
+        <p class = "bloques">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquid consequuntur delectus distinctio eius,
+          facilis odit quo! Accusantium alias cum cumque eaque, impedit ipsum, iste mollitia, nostrum quas ratione reiciendis voluptatibus!</p>
+        <p class = "bloques">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Assumenda doloremque dolores eaque error magni neque
+          nostrum temporibus ut. Eos, natus omnis! Amet consectetur dolor dolorem enim illo rerum similique totam!</p>
+        <p class = "bloques">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Adipisci aspernatur blanditiis, cum dolor, dolorem
+          ea, enim eos error itaque laborum porro provident quae ratione. Esse, iste, necessitatibus. Inventore, ipsa, magni?</p>
+        <p class = "bloques">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Corporis cumque eius et explicabo fuga harum, natus,
+          obcaecati, rem soluta tempora tenetur voluptatibus voluptatum? Accusantium delectus ea fugit minima nam neque.</p>
+      </div>
+
+      <div>
+        <p class = "bloques">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aliquid consequuntur delectus distinctio eius,
+          facilis odit quo! Accusantium alias cum cumque eaque, impedit ipsum, iste mollitia, nostrum quas ratione reiciendis voluptatibus!</p>
+        <p class = "bloques">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Assumenda doloremque dolores eaque error magni neque
+          nostrum temporibus ut. Eos, natus omnis! Amet consectetur dolor dolorem enim illo rerum similique totam!</p>
+        <p class = "bloques">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Adipisci aspernatur blanditiis, cum dolor, dolorem ea,
+          enim eos error itaque laborum porro provident quae ratione. Esse, iste, necessitatibus. Inventore, ipsa, magni?</p>
+        <p class = "bloques">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Corporis cumque eius et explicabo fuga harum, natus,
+          obcaecati, rem soluta tempora tenetur voluptatibus voluptatum? Accusantium delectus ea fugit minima nam neque.</p>
+      </div>
+
+    </article>
+
+  </section>
+
+  <script>
+    function funcion2(){
+      alert("El tamaño es:");
+      alert(document.getElementsByName("EstadoImagen").length);
+    }
+  </script>
+
+  <hr class = "none">
+
+  <section id = "EstadoImagen2" onclick = "funcion2()">
+    <hr>
+    <img src = "img/Cafe.jpg" alt = "cafe">
+    <hr>
+  </section>
+
+  <hr>
+
+  <section id = "ImagenLista" class = "flex">
+    <h2 class = "Listas">Imagen:</h2>
+    <h2 class = "Listas">Listas:</h2>
+  </section>
+
+  <section id = "ImagenLista2" class = "flex">
+    <h2 class = "Listas">Listas:</h2>
+    <h2 class = "Listas">Imagen:</h2>
+  </section>
+
+  <aside class = "EspacioCorrecto">
+
+    <article id = "EstiloImagenLista">
+      <img src = "img/Logo.png" alt = "Logo">
+    </article>
+
+    <article class = "flex PuntosListas">
+
+      <ul>
+        <li></li><li></li><li></li><li></li><li></li>
+        <li></li><li></li><li></li><li></li><li></li>
+      </ul>
+
+      <ul>
+        <li></li><li></li><li></li><li></li><li></li>
+        <li></li><li></li><li></li><li></li><li></li>
+      </ul>
+
+      <ul>
+        <li></li><li></li><li></li><li></li><li></li>
+        <li></li><li></li><li></li><li></li><li></li>
+      </ul>
+
+      <ul>
+        <li></li><li></li><li></li><li></li><li></li>
+        <li></li><li></li><li></li><li></li><li></li>
+      </ul>
+
+      <ul>
+        <li></li><li></li><li></li><li></li><li></li>
+        <li></li><li></li><li></li><li></li><li></li>
+      </ul>
+
+    </article>
+
+    <article id = "EstiloImagenLista2">
+      <img src = "img/Logo.png" alt = "Logo">
+    </article>
+
+  </aside>
+
+  <hr>
+
+  <nav id = "FondoBotones" class = "EspacioCorrecto">
+    <button class = "color1 blanco" onclick = "boton1()"><i class="fa-pixel fa-regular fa-house"></i></button>
+    <button class = "color2 blanco" onclick = "boton2()"><i class="fa-pixel fa-regular fa-house"></i></button>
+    <button class = "color3 blanco" onclick = "boton3()"><i class="fa-pixel fa-regular fa-house"></i></button>
+    <button class = "color4 blanco" onclick = "boton4()"><i class="fa-pixel fa-regular fa-house"></i></button>
+    <button class = "color5 blanco" onclick = "boton5()"><i class="fa-pixel fa-regular fa-house"></i></button>
+    <button class = "color6 blanco" onclick = "boton6()"><i class="fa-pixel fa-regular fa-house"></i></button>
+  </nav>
+
+  <script>
+    function boton1(){
+      for(var i = 0; i < document.getElementsByClassName('color1').length ;i++){
+        document.getElementsByClassName('PuntosListas')[i].classList.toggle('colorletra1');
+      }
+    }
+  </script>
+
+  <script>
+    function boton2(){
+      for(var i = 0; i < document.getElementsByClassName('color2').length ;i++){
+        document.getElementsByClassName('PuntosListas')[i].classList.toggle('colorletra2');
+      }
+    }
+  </script>
+
+  <script>
+    function boton3(){
+      for(var i = 0; i < document.getElementsByClassName('color3').length; i++){
+        document.getElementsByClassName('PuntosListas')[i].classList.toggle('colorletra3');
+      }
+    }
+  </script>
+
+  <script>
+    function boton4(){
+      for(var i = 0; i < document.getElementsByClassName('color4').length; i++){
+        document.getElementsByClassName('PuntosListas')[i].classList.toggle('colorletra4');
+      }
+    }
+  </script>
+
+  <script>
+    function boton5(){
+      for(var i = 0; i < document.getElementsByClassName('color5').length; i++){
+        document.getElementsByClassName('PuntosListas')[i].classList.toggle('colorletra5');
+      }
+    }
+  </script>
+
+  <script>
+    function boton6(){
+      for(var i = 0; i < document.getElementsByClassName('color6').length; i++){
+        document.getElementsByClassName('PuntosListas')[i].classList.toggle('colorletra6');
+      }
+    }
+  </script>
+
+  <hr>
+
+  <footer id = "DiseñoFinal">
+    <div><i><b>Todos los derechos reservados</b></i></div>
+    <div><i><b>Creador por Joshua Jimenez Campuzano</b></i></div>
+    <div><i><b>El dia 23/08/2026</b></i></div>
+  </footer>
+
+  <hr>
+
+</body>
+</html>

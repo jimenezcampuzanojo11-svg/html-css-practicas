@@ -1,0 +1,134 @@
+/*19 css*/
+
+.alinea{
+  display: flex;
+  justify-content: space-around;
+}
+
+.flex{
+  display: flex;
+}
+
+.encabezaditos{
+  background: mediumspringgreen;
+  color: white;
+  margin: 50px 25px 60px 25px;
+  padding: 13px 10px 10px 10px;
+  border-radius: 20px;
+  border: 4px solid green;
+}
+
+.encabezaditos:hover{
+  background: aqua;
+  border: 4px solid blue;
+}
+
+.media2{
+  display: none;
+}
+
+.Puntos{
+  font-size: 25px;
+  color: white;
+}
+
+.enlacitos{
+  text-decoration: none;
+  color: black;
+}
+
+.enlacitos:hover{
+  text-decoration: underline;
+}
+
+.enlaces{
+  text-decoration: none;
+  color: black;
+}
+
+.enlacesx{
+  text-decoration: none;
+  color: black;
+}
+
+.bloque{
+  display: block;
+}
+
+.centro{
+  display: flex;
+  justify-content: center;
+}
+
+.accion{
+  display: flex;
+  justify-content: center;
+  border-radius: 5px;
+  font-size: 20px !important;
+
+  color: white;
+  background: yellow;
+  border: 3px solid black;
+  margin: 20px 1px 10px 150px;
+  width: 400px;
+}
+
+.bloquesitos:hover{
+  color: white;
+  background: dodgerblue;
+}
+
+.leyenda{
+  font-size: 25px;
+}
+
+.informativo{
+  background: orange;
+  border: 3px solid orangered;
+  width: 513px;
+}
+
+.informativo:hover{
+  color: white;
+  border: 3px solid black;
+  background: darkorange;
+}
+
+.botones{
+  background: #f9ff72;
+  border: 2px solid red;
+}
+
+.botones:hover{
+  background: yellow;
+  border: 2px solid orangered;
+}
+
+.amarrillo{
+  color: yellow;
+}
+
+.amarrillo:active{
+  background: yellow !important;
+  color: white;
+}
+
+
+.naranja{
+  color: orange;
+}
+
+.naranja:active{
+  background: orange !important;
+  color: white;
+}
+
+.yinyang{
+  background: black;
+  border-block-color: white;
+}
+
+.yinyang:hover{
+  background: white;
+  border-block-color: black !important;
+}

@@ -1,0 +1,37 @@
+/*20 css*/
+
+@media (max-width: 710px) {
+
+  .media{
+    display: none;
+  }
+
+  .media2{
+    display: flex;
+  }
+
+  .media3{
+    display: block;
+  }
+
+  #ImagenUWU{
+    margin-left: -20px;
+    box-shadow: 10px 0px 0px 0px rgba(0,0,0,0.5);
+  }
+
+  .accion{
+    margin: 20px 1px 10px 90px;
+    background: pink;
+    border: 3px solid goldenrod;
+  }
+
+  #titulo{
+    margin: 5px 225px;
+    border-radius: 25px !important;
+  }
+
+  .informativo{
+    margin-left: 88px;
+    margin-bottom: 15px;
+  }
+}
