@@ -20,7 +20,7 @@ El repositorio está dividido en **19 carpetas numeradas (`01` a `19`)** para re
 
 ## 🔗 Proyectos Relacionados
 
-- 🟣 [Java Swing Prácticas](https://github.com/jimenezcampuzanojo11-svg/java-swing-practicas): Interfaces gráficas de escritorio construidas mediante código puro en Java Swing.
 - 📂 [Curso de MySQL - Prácticas y Modelado](https://github.com/jimenezcampuzanojo11-svg/curso-mysql-practicas): Respaldos, diagramas ER y scripts SQL.
-- 🟣 [Fundamentos y Lógica de Programación en Java](https://github.com/jimenezcampuzanojo11-svg/fundamentos-y-logica-java): Ejercicios de lógica, algoritmos y estructuras en NetBeans.
+-  🟣 [Fundamentos y Lógica de Programación en Java](https://github.com/jimenezcampuzanojo11-svg/fundamentos-y-logica-java): Ejercicios de lógica, algoritmos y estructuras en NetBeans.
+- 🟣 [Java Swing Prácticas](https://github.com/jimenezcampuzanojo11-svg/java-swing-practicas): Interfaces gráficas de escritorio construidas mediante código puro en Java Swing.
 - 🏢 [Sistema de Control Vacacional - Coca-Cola](https://github.com/jimenezcampuzanojo11-svg/sistema-coca-cola): Aplicación de escritorio en Java Swing.
